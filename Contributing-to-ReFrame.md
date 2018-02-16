@@ -140,4 +140,4 @@ Having said that, it is **not** safe to rebase a remote branch unless you really
 
 ## Coding style
 
-Please go through our [Coding Style Guide](coding-style) before submitting a merge request.
+Please go through our [Coding Style Guide](coding-style-guide) before submitting a merge request.
