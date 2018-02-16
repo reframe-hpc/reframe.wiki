@@ -136,10 +136,9 @@ In order to accept syntax (1), we ignore also E226.
 * Emacs:
    - Install the `py-autopep8` package
    - Add the following lines in your `.emacs` file (format file on save):
-
-   ```lisp
-(add-hook 'python-mode-hook 'py-autopep8-enable-on-save)
-(setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272"))
-   ```
+     ```lisp
+     (add-hook 'python-mode-hook 'py-autopep8-enable-on-save)
+     (setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272"))
+     ```
 * Vim:
-   - `https://github.com/tell-k/vim-autopep8`
+   - https://github.com/tell-k/vim-autopep8
