@@ -127,6 +127,7 @@ To promote consistency, our coding style builds upon PEP8 and defines the follow
 - The different groups must be separated by a single blank line.
 - Inside each group, `import ...` statements must precede the `from ... import ...` statements.
 - All the `import ...` and the `from ... import ...` statements must be sorted alphabetically.
+- Names imported with single line import statements must be sorted alphabetically
 
 An example of an import sequence follows:
 
@@ -143,6 +144,7 @@ from thirdparty.module import sth_else
 
 import reframe.utility.sanity as sn
 from reframe.core.pipeline import RegressionTest
+from reframe.core.exceptions import ConfigError, JobError
 ```
 
 # Formatting tools
