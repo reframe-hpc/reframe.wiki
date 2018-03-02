@@ -117,6 +117,34 @@ n = 2*x+1     # (3)
 ```
 In order to accept syntax (1), we ignore also E226.
 
+## Imports
+
+PEP8 leaves some grey area regarding the [imports](https://www.python.org/dev/peps/pep-0008/#imports).
+Apart from their order (standard library, third-party, application), it does not go into detail on how to arrange the `import ...` vs. `from ... import ...` statements.
+To promote consistency, our coding style builds upon PEP8 and defines the following rules:
+
+- The imports must be grouped into three major groups as required by PEP8.
+- The different groups must be separated by a single blank line.
+- Inside each group, `import ...` statements must precede the `from ... import ...` statements.
+- All the `import ...` and the `from ... import ...` statements must be sorted alphabetically.
+
+An example of an import sequence follows:
+
+```python
+import abc
+import os
+from datetime import datetime
+from subprocess import Popen
+
+import thirdparty
+import thirdparty.core
+from thirdparty.abc import sth
+from thirdparty.module import sth_else
+
+import reframe.utility.sanity as sn
+from reframe.core.pipeline import RegressionTest
+```
+
 # Formatting tools
 
 * `pycodestyle`
