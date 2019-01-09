@@ -8,6 +8,8 @@ In short, we ignore the following [PEP8 error codes](https://pycodestyle.readthe
 * E226: missing whitespace around arithmetic operator
 * E241: whitespace after `:`
 * E272: multiple spaces before keyword
+* E741: do not use variables named 'l', 'O', or 'I
+* W504: line break after binary operator
 
 A rationale for these exceptions follows.
 
@@ -150,11 +152,11 @@ from reframe.core.exceptions import ConfigError, JobError
 # Formatting tools
 
 * `pycodestyle`
-    - Usage: `pycodestyle --ignore=E129,E221,E226,E241,E272 [FILE|DIR]`
+    - Usage: `pycodestyle --ignore=E129,E221,E226,E241,E272,E741,W504 [FILE|DIR]`
     - Produces a list non-compliances.
 * `autopep8`
     - Based on `pycodestyle`, auto-corrects the source file.
-    - Usage: `autopep8 -i --ignore=E129,E221,E226,E241,E272 [FILE]`
+    - Usage: `autopep8 -i --ignore=E129,E221,E226,E241,E272,E741,W504 [FILE]`
 
 > **NOTE**:
 > Although auto-formatting tools do a great job in homogenizing the code and correcting formatting mistakes, they cannot fully replace the developer's best judgement, especially when splitting long lines.
@@ -168,7 +170,7 @@ from reframe.core.exceptions import ConfigError, JobError
    - Add the following lines in your `.emacs` file (format file on save):
      ```lisp
      (add-hook 'python-mode-hook 'py-autopep8-enable-on-save)
-     (setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272"))
+     (setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272,E741,W504"))
      ```
 * Vim:
    - https://github.com/tell-k/vim-autopep8
