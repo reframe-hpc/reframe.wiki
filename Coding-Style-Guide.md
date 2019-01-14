@@ -170,11 +170,11 @@ from reframe.core.exceptions import ConfigError, JobError
 # Formatting tools
 
 * `pycodestyle`
-    - Usage: `pycodestyle --ignore=E129,E221,E226,E241,E272,E741,W504 [FILE|DIR]`
+    - Usage: `pycodestyle --ignore=E129,E221,E226,E241,E272,E741,E742,E743,W504 [FILE|DIR]`
     - Produces a list non-compliances.
 * `autopep8`
     - Based on `pycodestyle`, auto-corrects the source file.
-    - Usage: `autopep8 -i --ignore=E129,E221,E226,E241,E272,E741,W504 [FILE]`
+    - Usage: `autopep8 -i --ignore=E129,E221,E226,E241,E272,E741,E742,E743,W504 [FILE]`
 
 > **NOTE**:
 > Although auto-formatting tools do a great job in homogenizing the code and correcting formatting mistakes, they cannot fully replace the developer's best judgement, especially when splitting long lines.
