@@ -87,7 +87,7 @@ multiline_dict = {
 
 ## Formatting operators
 
-In multiline conditionals we always split the line after the operator.
+In multiline conditionals we always split the line **after** the operator.
 For aesthetics reasons we allow alignment of the binary operators as follows:
 
 ```python
@@ -111,7 +111,7 @@ a_long      = 1
 a_very_long = 2
 ```
 
-For this reason, we ignore E221.
+For these reasons, we ignore E221 and W504.
 
 Finally, we allow the following type of aligning in successive assignemnts:
 
