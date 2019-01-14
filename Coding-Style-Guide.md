@@ -188,7 +188,7 @@ from reframe.core.exceptions import ConfigError, JobError
    - Add the following lines in your `.emacs` file (format file on save):
      ```lisp
      (add-hook 'python-mode-hook 'py-autopep8-enable-on-save)
-     (setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272,E741,W504"))
+     (setq py-autopep8-options '("--ignore=E129,E221,E226,E241,E272,E741,E742,E743,W504"))
      ```
 * Vim:
    - https://github.com/tell-k/vim-autopep8
