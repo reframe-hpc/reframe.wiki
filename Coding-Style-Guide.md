@@ -9,9 +9,27 @@ In short, we ignore the following [PEP8 error codes](https://pycodestyle.readthe
 * E241: whitespace after `:`
 * E272: multiple spaces before keyword
 * E741: do not use variables named 'l', 'O', or 'I
+* E742: do not define classes named ‘l’, ‘O’, or ‘I’
+* E743: do not define functions named ‘l’, ‘O’, or ‘I’
 * W504: line break after binary operator
 
 A rationale for these exceptions follows.
+
+## Variable names
+
+Variable names must be descriptive but not excessively long.
+We prefer abbreviations.
+We do allow length one variables of *any* character in certain contexts, e.g., as automatic variables in unit tests:
+
+```python
+# OK
+l = [1, 2]
+
+# not OK
+alist = [1, 2]
+```
+We believe that the appropriate variable naming is a matter of proper code review.
+For this reason, we choose to ignore the errors `E741`, `E742` and `E743`. 
 
 ## Line continuation
 
