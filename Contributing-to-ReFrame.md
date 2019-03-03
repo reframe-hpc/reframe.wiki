@@ -1,4 +1,4 @@
-In order to contribute to the project, you will have first to fork the repository (if you are a member of the official development team, this step is not needed).
+In order to contribute to the project, you will have first to fork the repository.
 After you have forked, you should create a new branch for your work.
 Direct pushes to master are disallowed (of course, you can push to your fork's master, but a good strategy is to try to keep your master in sync with the main development's master without "contaminating" it with commits that are not officially in the master, unless you really want to diverge).
 After you have finished your work, push your changes to *your* remote and then use Github to create a pull request (PR) to merge your new branch with the master of the main repository.
@@ -12,6 +12,47 @@ Notice the descriptive name in branches.
 Please do not use cryptic names, names referring to an issue number or very long names.
 You can add more details in your PR's description, in which you should also put a note of the actual issue number this request fixes, e.g., "Fixes issue #31".
 Github [recognises](https://help.github.com/articles/closing-issues-using-keywords/) the "fixes" keyword and will automatically close the corresponding issue as soon as your PR is merged into the master.
+
+## Pull request policy
+
+The title of the pull request is crucial, as it will appear almost intact as an entry in the Release Notes. Every PR must be formatted as follows:
+
+1. The PR title must be prefixed with one of the following tags. These will determine the section of the Release Notes, in which it will appear:
+
+    - `[feat]`: This PR introduces a new feature.
+    - `[bugfix]`: This PR introduces a bug fix.
+    - `[test]`: This PR introduces a new ReFrame test.
+    - `[doc]`: This PR introduces improvements to the documentation.
+    - `[ci]`: This PR introduces improvements to the CI of ReFrame itself.
+
+2. The title of PRs follows the [commit message policy](#commit-messages) described below but without the 50 characters limit. The titles must be in imperative form, e.g., `[feat] Add support for baking cakes`, `[bugfix] Fix framework crash when opening hot oven`. Titles such as `[feat] Adding support for X`, `[bugfix] Fixed bug X` are disallowed.
+
+3. The title of the PR must describe *briefly* and *precisely* what it offers. It should not be overly long. Details should be listed in the PR description.
+
+4. If the PR closes an open issue, this should be listed in the description as follows:
+
+   ```
+   Fixes #123.
+   ```
+   or
+   ```
+   Closes #123.
+   ```
+   These are special Github [keywords](https://help.github.com/articles/closing-issues-using-keywords) that will automatically close the issue, as soon as the PR is merged.
+
+    If the PR closes multiple issues, each issue must be placed in a *separate* line after the magic word. For example,
+
+    ```
+    Closes #123.
+    Closes #456.
+    ```
+
+    Putting multiple issue numbers in the same line, will only close the first one. The following will only close issue `#123`.
+
+    ```
+    # WRONG
+    Closes #123, #456.
+    ```
 
 ## Commit policy
 
