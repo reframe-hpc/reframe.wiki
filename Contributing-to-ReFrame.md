@@ -25,7 +25,7 @@ The title of the pull request is crucial, as it will appear almost intact as an 
     - `[doc]`: This PR introduces improvements to the documentation.
     - `[ci]`: This PR introduces improvements to the CI of ReFrame itself.
 
-2. The title of PRs follows the [commit message policy](#commit-messages) described below but without the 50 characters limit. The titles must be in imperative mood, e.g., `[feat] Add support for baking cakes`, `[bugfix] Fix framework crash when opening hot oven`. Titles such as `[feat] Adding support for X`, `[bugfix] Fixed bug X` are disallowed.
+2. The title of PRs follows the [commit message policy](#commit-messages) described below but without the 50 characters limit. The titles must be in imperative mood without a final full stop, e.g., `[feat] Add support for baking cakes`, `[bugfix] Fix framework crash when opening hot oven`. Titles such as `[feat] Adding support for X`, `[bugfix] Fixed bug X` are disallowed.
 
 3. The title of the PR must describe *briefly* and *precisely* what it offers. It should not be overly long. Details should be listed in the PR description.
 
@@ -47,7 +47,7 @@ The title of the pull request is crucial, as it will appear almost intact as an 
     Closes #456.
     ```
 
-    Putting multiple issue numbers in the same line, will only close the first one. The following will only close issue `#123`.
+    Putting multiple issue numbers in the same line, will only close the first one. The following will only close issue `#123`:
 
     ```
     # WRONG
