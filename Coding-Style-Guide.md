@@ -137,6 +137,28 @@ n = 2*x+1     # (3)
 ```
 In order to accept syntax (1), we ignore also E226.
 
+## Formatting strings
+
+We use single quotes for strings, except if a single quote is part of the string, in which case we are using double quotes:
+
+```python
+# OK
+s = 'hello, world'
+
+# OK
+s = "could not find file `foo.txt'"
+
+# not OK
+s = "hello, world"
+```
+
+For consistency, we use three single  quotes for docstrings:
+
+```python
+def foo():
+    '''Returns the FOO number.'''
+```
+
 ## Imports
 
 PEP8 leaves some grey area regarding the [imports](https://www.python.org/dev/peps/pep-0008/#imports).
