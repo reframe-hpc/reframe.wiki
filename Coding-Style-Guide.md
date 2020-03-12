@@ -13,7 +13,7 @@ In short, we ignore the following [PEP8 error codes](https://pycodestyle.readthe
 * E743: do not define functions named ‘l’, ‘O’, or ‘I’
 * W504: line break after binary operator
 
-A rationale for these exceptions follows.
+A rationale for these exceptions follows along with some other formatting conventions that are not prescribed by PEP8 explicitly, but should be followed by the ReFrame code.
 
 ## Variable names
 
@@ -54,6 +54,117 @@ After all, PEP8 leaves it [free](https://www.python.org/dev/peps/pep-0008/#inden
 > **NOTE** on commenting `if` blocks:
 >A comment that explains a specific branch should go *inside* the branch, not before the `if`.
 >If the comment explains generally what we check, it should go outside.
+
+## Use of blank lines
+
+Apart from the PEP8 requirements of the number of blank lines between functions, methods and classes, ReFrame code should follow the following rules:
+
+- Leave a blank line after each indented block of code, e.g., after `if`, `for`, `while`, `with` and `try/except` statements.
+- Leave a blank line before a line comment that explains the code following it
+- Other blank lines are discouraged.
+
+Here are some examples:
+
+```python
+if msg == 'hello':
+    do_sth()
+else:
+    do_sth_else()
+
+do_more_stuff_now()
+
+# not OK
+if msg == 'hello':
+    do_sth()
+else:
+    do_sth_else()
+do_more_stuff_now()
+
+# not OK
+if msg == 'hello':
+    do_sth()
+
+else:
+    do_sth_else()
+
+do_more_stuff_now()
+
+# not OK
+if msg == 'hello':
+    do_sth()
+else:
+
+    do_sth_else()
+
+do_more_stuff_now()
+
+# OK
+try:
+    x = mydict[key]
+except KeyError:
+    handle_error()
+
+do_other_stuff_now()
+
+# not OK
+try:
+    x = mydict[key]
+
+except KeyError:
+    handle_error()
+
+do_other_stuff_now()
+
+# not OK
+try:
+    x = mydict[key]
+except KeyError:
+
+    handle_error()
+
+do_other_stuff_now()
+```
+
+Some more examples follow on the use of single comments and blank lines.
+
+
+```python
+# OK
+
+# Create foos and bars
+foo1 = Foo()
+foo2 = Foo()
+bar1 = Bar()
+bar2 = Bar()
+
+# Connect foos with bars
+foo1.connect(bar1)
+foo2.connect(bar2)
+
+
+# not OK
+
+# Create foos and bars
+foo1 = Foo()
+foo2 = Foo()
+bar1 = Bar()
+bar2 = Bar()
+# Connect foos with bars
+foo1.connect(bar1)
+foo2.connect(bar2)
+
+
+# maybe OK
+
+# Create foos and bars
+foo1 = Foo()
+foo2 = Foo()
+bar1 = Bar()
+bar2 = Bar()
+
+foo1.connect(bar1)
+foo2.connect(bar2)
+```
 
 ## Formatting dictionaries
 
@@ -214,3 +325,14 @@ from reframe.core.exceptions import ConfigError, JobError
      ```
 * Vim:
    - https://github.com/tell-k/vim-autopep8
+
+# Copyright notice
+
+ReFrame is released under the BSD-3 license. The following text should be inserted ta the beginning of each file of the project:
+
+```
+# Copyright 2016-<current-year> Swiss National Supercomputing Centre (CSCS/ETH Zurich)
+# ReFrame Project Developers. See the top-level LICENSE file for details.
+#
+# SPDX-License-Identifier: BSD-3-Clause
+```
