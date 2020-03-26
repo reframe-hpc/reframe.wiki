@@ -328,7 +328,7 @@ from reframe.core.exceptions import ConfigError, JobError
 
 # Copyright notice
 
-ReFrame is released under the BSD-3 license. The following text should be inserted ta the beginning of each file of the project:
+ReFrame is released under the BSD-3 license. The following text should be inserted in the beginning of each file of the project:
 
 ```
 # Copyright 2016-<current-year> Swiss National Supercomputing Centre (CSCS/ETH Zurich)
