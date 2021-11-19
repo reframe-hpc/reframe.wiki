@@ -1,5 +1,3 @@
 <details>
-<summary> Conference Calls </summary>
-- blah blah
-- blah blah
+  <summary># Conference Calls</summary>
 </details>
