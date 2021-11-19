@@ -1,1 +1,0 @@
-This page keeps an archive of the ReFrame conference calls.
