@@ -1,6 +1,4 @@
-# Conference Calls
-
-<details>
+<Conference Calls>
 - blah blah
 - blah blah
-</details>
+</Conference Calls>
