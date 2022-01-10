@@ -1,6 +1,6 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 
-# January 10, 2022
+# January 11, 2022
 
 ## Agenda
 
