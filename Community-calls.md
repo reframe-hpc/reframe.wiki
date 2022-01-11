@@ -5,7 +5,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 ## Agenda
 
 - Welcome and introductions
-  -  Briefly introduce yourself and what are you using ReFrame for?
+  -  Briefly introduce yourself and where are you using (or planning to use) ReFrame?
 - Development status
    - Team & contributions
      - Core team (@ekouts, @jgphpc, @rsarm, @teojgo, @vkarak, @victorusu)
