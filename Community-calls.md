@@ -8,7 +8,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   -  Briefly introduce yourself and where are you using (or planning to use) ReFrame?
 - Development status
    - Team & contributions
-     - Core team (@ekouts, @jgphpc, @rsarm, @teojgo, @vkarak, @victorusu)
+     - Core team (@ekouts, @rsarm, @teojgo, @vkarak, @victorusu)
      - Contributions are more than welcome!
    - Development model
      - Release train model: A new release every two weeks; releases are not delayed; whatever is ready and merged gets released
