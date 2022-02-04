@@ -13,6 +13,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - Towards relaxing `valid_systems` and `valid_prog_environs`: https://github.com/eth-cscs/reframe/issues/1987
   - Submit single node job automatically on every node of a reframe partition: https://github.com/eth-cscs/reframe/issues/2334
 - Maintenance of scheduler backends
+- AOB
 
 
 # January 11, 2022
