@@ -8,6 +8,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - ReFrame 3.10.0 is out: https://github.com/eth-cscs/reframe/releases/tag/v3.10.0
   - Current sprint: https://github.com/eth-cscs/reframe/milestone/75
   - Added new labels to tag each issue with the framework part it refers to
+  - We plan to migrate the repo under `github.com/reframe-hpc`.
 - Community feedback on use cases
   - Do you use or plan to use ReFrame to test and deploy software stack, e.g., using Spack/EasyBuild?
   - Towards relaxing `valid_systems` and `valid_prog_environs`: https://github.com/eth-cscs/reframe/issues/1987
