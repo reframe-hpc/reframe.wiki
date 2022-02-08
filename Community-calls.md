@@ -6,7 +6,8 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 - Development updates
   - ReFrame 3.10.0 is out: https://github.com/eth-cscs/reframe/releases/tag/v3.10.0
-  - Current sprint: https://github.com/eth-cscs/reframe/milestone/75
+  - ReFrame 3.10.1 planned for today: https://github.com/eth-cscs/reframe/milestone/74?closed=1
+  - Next sprint: https://github.com/eth-cscs/reframe/milestone/75
   - Added new labels to tag each issue with the framework part it refers to
   - We plan to migrate the repo under `github.com/reframe-hpc`.
 - Community feedback on use cases
