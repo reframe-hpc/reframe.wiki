@@ -2,6 +2,20 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 # February 8, 2022
 
+## Attendees
+
+- Vasileios Karakasis (CSCS)
+- Victor Holanda (CSCS)
+- Theofilos Manitaras (CSCS)
+- Jg Piccinali (CSCS)
+- Stefan Wolfsheimer
+- Kenneth Hoste (HPC-UGent)
+- Åke Sandgren (Umeå Univ)
+- Ben Fulton
+- Caspar van Leeuwen (SURF)
+- Rafael Sarmiento (CSCS)
+- Carlos Rosales
+
 ## Agenda
 
 - Development updates
@@ -12,11 +26,24 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - We plan to migrate the repo under `github.com/reframe-hpc`.
 - Community feedback on use cases
   - Do you use or plan to use ReFrame to test and deploy software stack, e.g., using Spack/EasyBuild?
+    - Feedback: This is an interesting feature for both Spack and EasyBuild for exploring different build configurations, but it's not likely to be used for deploying the software stack.
   - Towards relaxing `valid_systems` and `valid_prog_environs`: https://github.com/eth-cscs/reframe/issues/1987
+    - Key challenge here is to integrate also the `resources` that can be defined in the configuration, which are accessed now through `extra_rerources` inside the test.
+    - There are three types of system-related attributes: features, key/value properties and scheduler resources.
   - Submit single node job automatically on every node of a reframe partition: https://github.com/eth-cscs/reframe/issues/2334
+    - would be very useful to find "bad nodes" in a given reservation
+    - automatically submit a separate copy of a test to each node
+    - for now, nothing combinatorial (explodes quickly after 2 nodes...)
+    - combinatorial combos could be pick N out of M possibilities at random, or strided throughout set of 100 nodes (1-10, 11-20, etc.)
+        - selection mechanism is really needed when running 16-node tests out of 100 available nodes
+    - Caspar: could tests somehow indicate that they want to use flexible allocation?
+        - example: gpuburn to check thermal throtlling of GPUs ("hardware test")
+        - tests that aim to validate working software are probably less interesting to run with flexible allocation
+        - idea: `--flex-alloc-singlenode=idle:testXYZ,testABC` => only run these 2 specific single node tests across all nodes
+    - Theo: Should the tests in such scenario share a single-stage directory so as to avoid redundant builds?
+    - Åke: This case should be addressed by fixtures, where the build part of the test is a fixture and you only dynamically parametrise the run test.
 - Maintenance of scheduler backends
 - AOB
-
 
 # January 11, 2022
 
