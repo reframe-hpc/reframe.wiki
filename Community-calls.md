@@ -1,5 +1,25 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 
+# February 22, 2022
+
+## Attendees
+
+## Agenda
+- We will skip 3.10.2 and target [3.11.0](https://github.com/eth-cscs/reframe/projects/35) for March 22; two dev releases in-between.
+  - Bug fixes
+    - Fixed weird behaviour when overriding hooks within the same test (https://github.com/eth-cscs/reframe/pull/2436)
+    - Fixed sub-configuration selection when running tests (https://github.com/eth-cscs/reframe/pull/2438)
+    - Do not set up Spack shell support (https://github.com/eth-cscs/reframe/pull/2424)
+  - Enhancements
+    - Control which attributes, variables or parameters can be logged (https://github.com/eth-cscs/reframe/pull/2428); current behaviour can cause problems with Logstash and lose records.
+    - Remove pipeline timings from output.
+  - OSU library test and the associated CSCS tests PR (under review): https://github.com/eth-cscs/reframe/pull/2421
+  - Next sprint: https://github.com/eth-cscs/reframe/milestone/76
+- Community feedback
+  - [Extension](https://github.com/eth-cscs/reframe/issues/1987) of the `valid_systems` and `valid_prog_environs` syntax is still work in progress. What if we supported basic compiler abstractions as in Spack [here](https://github.com/spack/spack/blob/develop/lib/spack/spack/compilers/cce.py)?
+     - There are no plans for compiler auto-detection and auto-generation of the `environments` configuration section.
+  - Use cases of running a test session continuously until a time limit is reached: https://github.com/eth-cscs/reframe/issues/619
+
 # February 8, 2022
 
 ## Attendees
