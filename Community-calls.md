@@ -19,6 +19,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - [Extension](https://github.com/eth-cscs/reframe/issues/1987) of the `valid_systems` and `valid_prog_environs` syntax is still work in progress. What if we supported basic compiler abstractions as in Spack [here](https://github.com/spack/spack/blob/develop/lib/spack/spack/compilers/cce.py)?
      - There are no plans for compiler auto-detection and auto-generation of the `environments` configuration section.
   - Use cases of running a test session continuously until a time limit is reached: https://github.com/eth-cscs/reframe/issues/619
+- AOB
 
 # February 8, 2022
 
