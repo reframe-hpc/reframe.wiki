@@ -4,6 +4,18 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 ## Attendees
 
+- Vasileios Karakasis (CSCS)
+- Theofilos Manitaras (CSCS)
+- Eirini Koutsaniti (CSCS)
+- Jg Piccinali (CSCS)
+- Kenneth Hoste (HPC-UGent)
+- Åke Sandgren (Umeå Univ)
+- Rafael Sarmiento (CSCS)
+- Carlos Rosales (Amazon)
+- Richard Henwood (Arm)
+- Simon Branford (Univ. of Birmingham)
+
+
 ## Agenda
 - We will skip 3.10.2 and target [3.11.0](https://github.com/eth-cscs/reframe/projects/35) for March 22; two dev releases in-between.
   - Bug fixes
@@ -17,8 +29,14 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - Next sprint: https://github.com/eth-cscs/reframe/milestone/76
 - Community feedback
   - [Extension](https://github.com/eth-cscs/reframe/issues/1987) of the `valid_systems` and `valid_prog_environs` syntax is still work in progress. What if we supported basic compiler abstractions as in Spack [here](https://github.com/spack/spack/blob/develop/lib/spack/spack/compilers/cce.py)?
-     - There are no plans for compiler auto-detection and auto-generation of the `environments` configuration section.
+     - Vasileios: There are no plans for compiler auto-detection and auto-generation of the `environments` configuration section.
+     - Kenneth: this could quickly become a time-consuming task, since also compiler versions, etc. are relevant
+     - Kenneth: this seems like an opportunity for a common Python library that could be leveraged by ReFrame, Spack, EasyBuild, ...
+        - kind of similar to `archspec` (cfr. `-mtune` & co options that `archspec` knows about, but compiler flags for OpenMP is out-of-scope there...
+     - Richard: Delegate the compilation task fully onto Spack and use the compiler info to generate the ReFrame config on-the-fly. Then ReFrame tests are monkey-patched to parametrise them over the various specs.
   - Use cases of running a test session continuously until a time limit is reached: https://github.com/eth-cscs/reframe/issues/619
+    - could be used for burn-in testing, simulate user workload, ...
+    - also related to exploring range of combinations for multi-node tests, since often not enough tests are generated to actually fill a system
 - Meeting frequency
 - AOB
 
@@ -30,13 +48,13 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 - Victor Holanda (CSCS)
 - Theofilos Manitaras (CSCS)
 - Jg Piccinali (CSCS)
-- Stefan Wolfsheimer
+- Stefan Wolfsheimer (SURF0
 - Kenneth Hoste (HPC-UGent)
-- Åke Sandgren (Umeå Univ)
-- Ben Fulton
+- Åke Sandgren (Umeå Univ.)
+- Ben Fulton (Indiana Univ.)
 - Caspar van Leeuwen (SURF)
 - Rafael Sarmiento (CSCS)
-- Carlos Rosales
+- Carlos Rosales (Amazon)
 
 ## Agenda
 
