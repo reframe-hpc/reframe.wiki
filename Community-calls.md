@@ -2,7 +2,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 # March 22, 2022
 
-- We will delay 3.11.0 for two weeks (work got stuck due to limited availability of the team)
+- We will delay 3.11.0 for two weeks (work got stuck due to limited availability of the team), but an rc release will be done today.
 - Draft PRs
   - Syntax extensions for `valid_systems` and `valid_prog_environs`: https://github.com/eth-cscs/reframe/pull/2479
   - OSU microbenchmarks library test (https://github.com/eth-cscs/reframe/pull/2421)
