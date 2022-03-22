@@ -1,5 +1,17 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 
+# March 22, 2022
+
+- We will delay 3.11.0 for two weeks (work got stuck due to limited availability of the team)
+- Draft PRs
+  - Syntax extensions for `valid_systems` and `valid_prog_environs`: https://github.com/eth-cscs/reframe/pull/2479
+  - OSU microbenchmarks library test (https://github.com/eth-cscs/reframe/pull/2421)
+    - Still requires a bit of fine tuning, but it will soon be ready to merge.
+  - Generating node-pinned tests (https://github.com/eth-cscs/reframe/pull/2458)
+    - We needed to address some limitations on how we can dynamically generate tests
+    - https://github.com/eth-cscs/reframe/pull/2470
+    - https://github.com/eth-cscs/reframe/pull/2474
+
 # February 22, 2022
 
 ## Attendees
