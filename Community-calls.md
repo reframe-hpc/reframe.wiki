@@ -14,6 +14,7 @@ Developments updates
   - The implementation fixes also the bug with `--skip-{system|prgenv}-check` options when using fixtures.
 - Still WIP: Distributing a set of tests over multiple nodes (https://github.com/eth-cscs/reframe/pull/2458)
 - v3.11.0 is planned for Wed. 13/4, since we need to have the two major features above merged.
+- April 19 call will be skipped.
 
 # March 22, 2022
 
