@@ -18,10 +18,10 @@ Developments updates
 
 ## Participants
 
-Vasileios Karakasis (CSCS)
-Victor Holanda (CSCS)
-Theofilos Manitaras (CSCS)
-Simon Bradford (Univ. Birmingham)
+- Vasileios Karakasis (CSCS)
+- Victor Holanda (CSCS)
+- Theofilos Manitaras (CSCS)
+- Simon Bradford (Univ. Birmingham)
 
 ## Agenda
 
