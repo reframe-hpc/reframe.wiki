@@ -1,6 +1,29 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 
+# April 5, 2022
+
+## Participants
+
+## Agenda
+
+Developments updates
+
+- OSU microbenchmarks as a library tests are merged
+- Almost done with the extended syntax of `valid_systems` and `valid_prog_environs` (https://github.com/eth-cscs/reframe/pull/2479)
+  - We had to reimplement how valid systems/environments are selected in order to make it work with fixtures
+  - The implementation fixes also the bug with `--skip-{system|prgenv}-check` options when using fixtures.
+- Still WIP: Distributing a set of tests over multiple nodes (https://github.com/eth-cscs/reframe/pull/2458)
+
 # March 22, 2022
+
+## Participants
+
+Vasileios Karakasis (CSCS)
+Victor Holanda (CSCS)
+Theofilos Manitaras (CSCS)
+Simon Bradford (Univ. Birmingham)
+
+## Agenda
 
 - We will delay 3.11.0 for two weeks (work got stuck due to limited availability of the team), but an rc release will be done today.
 - Draft PRs
