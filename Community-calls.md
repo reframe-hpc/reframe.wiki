@@ -13,6 +13,7 @@ Developments updates
   - We had to reimplement how valid systems/environments are selected in order to make it work with fixtures
   - The implementation fixes also the bug with `--skip-{system|prgenv}-check` options when using fixtures.
 - Still WIP: Distributing a set of tests over multiple nodes (https://github.com/eth-cscs/reframe/pull/2458)
+- v3.11.0 is planned for Wed. 13/4, since we need to have the two major features above merged.
 
 # March 22, 2022
 
