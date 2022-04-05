@@ -4,6 +4,13 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 ## Participants
 
+- Vasileios Karakasis (CSCS)
+- Ake Sandgren (UMEA)
+- Rafael Sarmiento (CSCS)
+- Eirini Koutsaniti (CSCS)
+- Theofilos Manitaras (CSCS)
+- Carlos Rosales Fernandez (Amazon)
+
 ## Agenda
 
 Developments updates
@@ -15,6 +22,8 @@ Developments updates
 - Still WIP: Distributing a set of tests over multiple nodes (https://github.com/eth-cscs/reframe/pull/2458)
 - v3.11.0 is planned for Wed. 13/4, since we need to have the two major features above merged.
 - April 19 call will be skipped.
+- Ake: When do you plan to split the repo and the site-specific tests?
+  - We do plan to focus on it as soon as 3.11.0 is out.
 
 # March 22, 2022
 
