@@ -1,5 +1,22 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 
+# May 3, 2022
+
+## Participants
+
+## Agenda
+
+Development updates
+
+- ReFrame 3.11.0 released on April 13.
+- Key new features:
+  - New `--distribute` option that allows distributing single-node jobs over a set of nodes. It can also be combined with the `-J` option, for example to submit jobs to fill a reservation: `--distribute=all -J reservation=cool`. The current valid partition is always taken into account.
+  - Extended syntax for `valid_systems` and `valid_prog_environs` that allows selecting systems and environments based on features and properties.
+  - New `CustomBuild` build backend that delegates the building of test code entirely to users. If you use it, be aware of the side effects of your build scripts!
+  - Explicitly mark variables and parameters as loggable.
+- Future directions:
+  - Backlog for 3.12 (tentative): https://github.com/eth-cscs/reframe/projects/36
+
 # April 5, 2022
 
 ## Participants
