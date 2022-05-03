@@ -20,6 +20,7 @@ Development updates
   - Extended syntax for `valid_systems` and `valid_prog_environs` that allows selecting systems and environments based on features and properties.
   - New `CustomBuild` build backend that delegates the building of test code entirely to users. If you use it, be aware of the side effects of your build scripts!
   - Explicitly mark variables and parameters as loggable.
+  - New library tests merged in.
 
 - Future directions:
   - Move the repo out of `eth-cscs` domain and separate the CSCS tests.
