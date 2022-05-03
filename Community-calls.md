@@ -4,6 +4,12 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 
 ## Participants
 
+- Vasileios Karakasis (CSCS)
+- Kenneth Hoste (UGent)
+- Victor Holanda (CSCS)
+- Carlos Rosales-Fernandez (AWS)
+- Theofilos Manitaras (CSCS)
+
 ## Agenda
 
 Development updates
@@ -14,9 +20,15 @@ Development updates
   - Extended syntax for `valid_systems` and `valid_prog_environs` that allows selecting systems and environments based on features and properties.
   - New `CustomBuild` build backend that delegates the building of test code entirely to users. If you use it, be aware of the side effects of your build scripts!
   - Explicitly mark variables and parameters as loggable.
+
 - Future directions:
   - Move the repo out of `eth-cscs` domain and separate the CSCS tests.
+  - Continue work on test libraries
   - Backlog for 3.12 (tentative): https://github.com/eth-cscs/reframe/projects/36
+
+## Action Items
+
+- Set up a separate meeting with EESSI community on defining common systems/environment properties and features (Victor will make a Doodle and post it in the #confcalls channel).
 
 # April 5, 2022
 
