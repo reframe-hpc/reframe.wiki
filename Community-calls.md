@@ -5,7 +5,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 ## Participants
 
 - Vasileios Karakasis (CSCS)
-- Kenneth Hoste (UGent)
+- Kenneth Hoste (HPC-UGent)
 - Victor Holanda (CSCS)
 - Carlos Rosales-Fernandez (AWS)
 - Theofilos Manitaras (CSCS)
