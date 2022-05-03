@@ -15,6 +15,7 @@ Development updates
   - New `CustomBuild` build backend that delegates the building of test code entirely to users. If you use it, be aware of the side effects of your build scripts!
   - Explicitly mark variables and parameters as loggable.
 - Future directions:
+  - Move the repo out of `eth-cscs` domain and separate the CSCS tests.
   - Backlog for 3.12 (tentative): https://github.com/eth-cscs/reframe/projects/36
 
 # April 5, 2022
