@@ -11,7 +11,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 - Gpu Burn test is now a library test, as of [#2503](https://github.com/reframe-hpc/reframe/pull/2503)
 - Latest features and bugfixes:
   - Allow setting fixture variables from the command line [#2515](https://github.com/reframe-hpc/reframe/pull/2515)
-  - Add `--mode` option to GitLab CI pipeline command [#1725](https://github.com/reframe-hpc/reframe/issues/1725)
+  - Add `--mode` option to GitLab CI pipeline command [#2514](https://github.com/reframe-hpc/reframe/issues/2514)
   - Check that PBS output is written back to working directory before setting the job as completed [#2519](https://github.com/reframe-hpc/reframe/pull/2519)
 - Future directions:
   - Working on making tests container-runtime agnostic [#2396](https://github.com/reframe-hpc/reframe/issues/2396)
