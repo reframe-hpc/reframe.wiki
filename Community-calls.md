@@ -12,8 +12,7 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 - Future directions:
   - Working on making tests container-runtime agnostic [#2396](https://github.com/reframe-hpc/reframe/issues/2396)
   - Support configuration scopes [#1725](https://github.com/reframe-hpc/reframe/issues/1725)
-  - Convert more CSCS tests to library tests
-  - Backlog for 3.12 (tentative): https://github.com/eth-cscs/reframe/projects/36
+  - Convert more CSCS tests to library tests\
 
 # May 3, 2022
 
