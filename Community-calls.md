@@ -9,7 +9,6 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 - ReFrame repository has been moved to https://github.com/reframe-hpc/reframe
 - The CSCS checks have not yet been separated from the main repo
 - Gpu Burn test is now a library test, as of https://github.com/reframe-hpc/reframe/pull/2503
-
 - Future directions:
   - Separate the CSCS tests.
   - Convert more CSCS tests to library tests
