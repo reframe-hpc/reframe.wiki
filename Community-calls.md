@@ -1,5 +1,5 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
-# May 31, 2022
+# June 14, 2022
 
 ## Participants
 
