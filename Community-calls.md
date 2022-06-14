@@ -13,9 +13,9 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
   - Allow setting fixture variables from the command line [#2515](https://github.com/reframe-hpc/reframe/pull/2515)
   - Add `--mode` option to GitLab CI pipeline command [#2514](https://github.com/reframe-hpc/reframe/issues/2514)
   - Check that PBS output is written back to working directory before setting the job as completed [#2519](https://github.com/reframe-hpc/reframe/pull/2519)
-- Future directions:
+- Upcoming plans (https://github.com/reframe-hpc/reframe/milestone/81):
   - Working on making tests container-runtime agnostic [#2396](https://github.com/reframe-hpc/reframe/issues/2396)
-  - Support configuration scopes [#1725](https://github.com/reframe-hpc/reframe/issues/1725)
+  - Support more flexible ways of configuration [#1725](https://github.com/reframe-hpc/reframe/issues/1725)
   - Convert more CSCS tests to library tests
 
 # May 3, 2022
