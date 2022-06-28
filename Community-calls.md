@@ -1,6 +1,8 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 # June 28, 2022
 
+Meeting cancelled due to not enough participation.
+
 ## Participants
 
 
