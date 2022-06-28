@@ -1,5 +1,5 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
-# June 14, 2022
+# June 28, 2022
 
 ## Participants
 
@@ -9,12 +9,16 @@ This page holds (temporarily) the agenda and minutes of the bi-weekly community 
 - ReFrame repository has been moved to https://github.com/reframe-hpc/reframe
 - The CSCS checks have been separated from the main repo, in https://github.com/eth-cscs/cscs-reframe-tests
 - Gpu Burn test is now a library test, as of [#2503](https://github.com/reframe-hpc/reframe/pull/2503)
+- ReFrame 3.11.2 released ([Release Notes](https://github.com/reframe-hpc/reframe/releases/tag/v3.11.2))
+- ReFrame 3.12.0 planned for end of this week.
+  - After that the `4.x` branch will be merged into the master and we will start moving towards 4.0 ([Tentative backlog](https://github.com/reframe-hpc/reframe/projects/27))
 - Latest features and bugfixes:
   - Allow setting fixture variables from the command line [#2515](https://github.com/reframe-hpc/reframe/pull/2515)
   - Add `--mode` option to GitLab CI pipeline command [#2514](https://github.com/reframe-hpc/reframe/issues/2514)
   - Check that PBS output is written back to working directory before setting the job as completed [#2519](https://github.com/reframe-hpc/reframe/pull/2519)
-- Upcoming plans (https://github.com/reframe-hpc/reframe/milestone/81):
   - Working on making tests container-runtime agnostic [#2396](https://github.com/reframe-hpc/reframe/issues/2396)
+  - Performance improvements in test case generation [#2544](https://github.com/reframe-hpc/reframe/pull/2544)
+- Upcoming plans (https://github.com/reframe-hpc/reframe/milestone/81):
   - Support more flexible ways of configuration [#1725](https://github.com/reframe-hpc/reframe/issues/1725)
   - Convert more CSCS tests to library tests
 
