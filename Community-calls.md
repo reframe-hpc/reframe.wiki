@@ -1,13 +1,14 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
-# June 28, 2022
+# July 12, 2022
 
-*Meeting cancelled due to not sufficient participation.*
 
 ## Participants
 
 
 ## Agenda
 
+- Frequency of this meeting
+  * Suggestion to reduce to monthly.
 - ReFrame repository has been moved to https://github.com/reframe-hpc/reframe
 - The CSCS checks have been separated from the main repo, in https://github.com/eth-cscs/cscs-reframe-tests
 - Gpu Burn test is now a library test, as of [#2503](https://github.com/reframe-hpc/reframe/pull/2503)
