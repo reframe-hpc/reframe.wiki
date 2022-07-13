@@ -1,6 +1,7 @@
 This page holds (temporarily) the agenda and minutes of the bi-weekly community conference calls.
 # July 12, 2022
 
+Call skipped due to low participance.
 
 ## Participants
 
