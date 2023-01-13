@@ -1,17 +1,18 @@
-In order to contribute to the project, you will have first to fork the repository.
-After you have forked, you should create a new branch for your work.
-Direct pushes to master are disallowed (of course, you can push to your fork's master, but a good strategy is to try to keep your master in sync with the main development's master without "contaminating" it with commits that are not officially in the master, unless you really want to diverge).
-After you have finished your work, push your changes to *your* remote and then use Github to create a pull request (PR) to merge your new branch with the master of the main repository.
-Though not strictly required, we do have the following recommended naming convention for branches:
+Since version 4.0, there are two main branches in ReFrame's repository:
 
-* Feature branches: `feature/pbs-scheduler`
-* Bug fix branches: `bugfix/incorrect-host-parsing`
-* New regression check branches: `check/hello-world-codes`
+- `master`: This branch holds the latest stable version and its HEAD may also include yet unpublished bug fixes.
+- `develop`: This branch holds the development of the next version.
+  This is the default branch, but read on to understand where your contribution should be targeted to.
 
-Notice the descriptive name in branches.
-Please do not use cryptic names, names referring to an issue number or very long names.
-You can add more details in your PR's description, in which you should also put a note of the actual issue number this request fixes, e.g., "Fixes issue #31".
-Github [recognises](https://help.github.com/articles/closing-issues-using-keywords/) the "fixes" keyword and will automatically close the corresponding issue as soon as your PR is merged into the master.
+In order to contribute to the project, you will have first to fork the repository and submit a pull request from one of your fork's branches.
+Depending on your contribution, you should target a different branch:
+
+- New features, bug fixes for new features, documentation of new features should target the `develop` branch, which is also the default.
+- Bug fixes and documentation updates of an already published stable release should target directly the `master` branch.
+  Changes introduced to master have a quicker turn around time as they will be released as patch-level bumps, whereas changes in `develop` will be scheduled for release with the next minor or major version bump.
+
+The `develop` branch is kept in sync with the `master` so that any bug fixes introduced are carried forward to the next release.
+When a minor or major release of a new version is made, `develop` will be merged into `master` and tagged accordingly.
 
 ## Pull request policy
 
