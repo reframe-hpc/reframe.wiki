@@ -8,7 +8,7 @@ In order to contribute to the project, you will have first to fork the repositor
 Depending on your contribution, you should target a different branch:
 
 - New features, bug fixes for new features, documentation of new features should target the `develop` branch, which is also the default.
-- Bug fixes and documentation updates of an already published stable release should target directly the `master` branch.
+- Bug fixes, documentation updates and small enhancements of an already published stable release may target directly the `master` branch.
   Changes introduced to master have a quicker turn around time as they will be released as patch-level bumps, whereas changes in `develop` will be scheduled for release with the next minor or major version bump.
 
 The `develop` branch is kept in sync with the `master` so that any bug fixes introduced are carried forward to the next release.
