@@ -1,3 +1,5 @@
+## Which branch should a pull request target
+
 Since version 4.0, there are two main branches in ReFrame's repository:
 
 - `master`: This branch holds the latest stable version and its HEAD may also include yet unpublished bug fixes.
@@ -11,8 +13,29 @@ Depending on your contribution, you should target a different branch:
 - Bug fixes, documentation updates and small enhancements of an already published stable release may target directly the `master` branch.
   Changes introduced to master have a quicker turn around time as they will be released as patch-level bumps, whereas changes in `develop` will be scheduled for release with the next minor or major version bump.
 
-The `develop` branch is kept in sync with the `master` so that any bug fixes introduced are carried forward to the next release.
-When a minor or major release of a new version is made, `develop` will be merged into `master` and tagged accordingly.
+The `develop` and `master` branch are generally divergent, but they are sync'ed in every release.
+- In patch releases, there is a partial sync; `master` will be merged to `develop`, so that any bug fixes or documentation updates are adopted in `develop` too.
+- In normal releases, there is a full sync; `develop` will be merged into `master` and the new release will be tagged.
+
+### Targeting the wrong branch
+
+If you branched off from the the wrong branch (e.g., `develop` instead of `master`) and you would like to change your PR target, simply changing the pull request base branch is not enough.
+Here are the steps you would need to follow:
+
+1. Change the target branch to the desired one (e.g., `master`)
+2. In your local working copy, create a new branch starting from the desired branch
+3. Cherry-pick the commits from your original branch to the new one
+4. Force push to your remote branch
+
+Here's an example of steps (2)-(4) assuming that you want to reopen your bugfix PR on `bugfix/xyz` against `master`:
+
+```
+git checkout master
+git checkout -b bugfix/xyz_new
+git cherry-pick <your-commits-from-xyz-branch>
+git push <your-remote> +bugfix/xyz_new:bugfix/xyz
+```
+
 
 ## Pull request policy
 
