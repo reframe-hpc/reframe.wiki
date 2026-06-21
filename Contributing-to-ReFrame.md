@@ -80,6 +80,15 @@ The title of the pull request is crucial, as it will appear almost intact as an 
 
 ## Commit policy
 
+### Developer Certificate of Origin
+
+This project requires a [Developer Certificate of Origin](https://developercertificate.org/) (DCO) on Pull Requests. It essentially requires all commit messages to contain the `Signed-off-by` line with an email address that matches the commit author.
+In practice, this can be easily achieved by passing the `-s` option to git: 
+
+```bash
+git commit -s -m 'My commit message'
+```
+
 ### Commit messages
 Commit messages must have a subject line and optionally a more detailed message.
 The subject line *must* be short and **descriptive**.
