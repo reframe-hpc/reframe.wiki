@@ -4,4 +4,5 @@ Welcome to the reframe wiki!
 * [ReFrame stable releases](https://github.com/eth-cscs/reframe/releases)
 * [Contributing to the project](contributing-to-reframe)
 * [Coding Style Guide](coding-style-guide)
-* [Community calls](community-calls)
+* [Developer team meetings](https://hackmd.io/qmnkydW4RJ6pqztZkBTeeg?view)
+* [Community calls](community-calls) (discontinued)
